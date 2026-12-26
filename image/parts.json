@@ -1,0 +1,1 @@
+[["alpine-minirootfs", "linux"], ["pip install", "django"], ["^RUN (/bin/sh -c )?(set|apk|for)", "python"], ["", "app"]]

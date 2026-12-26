@@ -1,0 +1,7 @@
+{
+  "ID": "sandbox-nautra-django",
+  "NAME": "Django",
+  "ACCENT": "#0c6b49",
+  "HINT": "ログイン：demo / demo（データはこのタブの中だけ）",
+  "HELP": "サーバーはありません。公式の Python イメージに載せた Django と SQLite が、このタブの中で動きます。起動したら管理画面に demo / demo でログインして、本の追加、編集、検索ができます。初回は約30 MB を読み込みます。"
+}
