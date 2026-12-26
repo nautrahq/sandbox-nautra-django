@@ -2,6 +2,14 @@
   "ID": "sandbox-nautra-django",
   "NAME": "Django",
   "ACCENT": "#0c6b49",
-  "HINT": "ログイン：demo / demo（データはこのタブの中だけ）",
-  "HELP": "サーバーはありません。公式の Python イメージに載せた Django と SQLite が、このタブの中で動きます。起動したら管理画面に demo / demo でログインして、本の追加、編集、検索ができます。初回は約30 MB を読み込みます。"
+  "HINT": {
+    "en": "Log in with demo / demo. The data lives in this tab only",
+    "ja": "ログイン：demo / demo（データはこのタブの中だけ）",
+    "zh": "登录：demo / demo（数据只保存在此标签页）"
+  },
+  "HELP": {
+    "en": "There is no server. Django and SQLite, on the official Python image, run inside this tab. Once they are up, log in to the admin with demo / demo to add, edit and search books. The first visit downloads about 30 MB.",
+    "ja": "サーバーはありません。公式の Python イメージに載せた Django と SQLite が、このタブの中で動きます。起動したら管理画面に demo / demo でログインして、本の追加、編集、検索ができます。初回は約30 MB を読み込みます。",
+    "zh": "没有服务器。基于官方 Python 镜像的 Django 和 SQLite 就在此标签页中运行。启动后用 demo / demo 登录管理后台，即可添加、编辑和搜索图书。首次访问需下载约 30 MB。"
+  }
 }
