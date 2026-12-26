@@ -15,9 +15,9 @@ export default {
   // What comes up in turn: how many pieces of arm64 code Nautra has translated by then (measured,
   // for the picture only), and what the server prints when it has.
   steps: [
-    { part: 'python', count: 4950, until: 'Starting gunicorn', say: { en: 'Starting Python', ja: 'Python を起動しています', zh: '正在启动 Python' } },
-    { part: 'django', count: 7450, until: 'Control socket', say: { en: 'gunicorn is loading Django', ja: 'gunicorn が Django を読み込んでいます', zh: 'gunicorn 正在加载 Django' } },
-    { part: 'app', count: 10480, say: { en: 'Asking Django for the first page', ja: '最初のページを Django に頼んでいます', zh: '正在向 Django 请求首页' } }
+    { part: 'python', count: 3410, until: 'Starting gunicorn', say: { en: 'Starting Python', ja: 'Python を起動しています', zh: '正在启动 Python' } },
+    { part: 'django', count: 5060, until: 'Control socket', say: { en: 'gunicorn is loading Django', ja: 'gunicorn が Django を読み込んでいます', zh: 'gunicorn 正在加载 Django' } },
+    { part: 'app', count: 7620, say: { en: 'Asking Django for the first page', ja: '最初のページを Django に頼んでいます', zh: '正在向 Django 请求首页' } }
   ],
   parts: [
     { id: 'screen', name: { en: 'Screen', ja: '画面', zh: '画面' }, about: { en: 'Clicks and forms reach Django', ja: 'クリックもフォームも Django に届く', zh: '点击和表单都会送达 Django' }, colors: ['#ffffff', '#d5d0e2', '#c1bbd2'] },
