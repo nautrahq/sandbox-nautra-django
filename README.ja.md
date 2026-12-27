@@ -2,7 +2,7 @@
 
 [English](README.md) | 日本語 | [中文](README.zh.md)
 
-**試す：https://sandbox-django.nautra.dev/**（パソコンの新しい Chrome か Edge で開いてください）
+**試す：https://sandbox-django.nautra.dev/**（パソコンの新しい Chrome、Edge、Firefox で開いてください）
 
 `python:3.13-alpine` に Django 5.2、gunicorn、SQLite を載せた本の管理画面です。Wasm 用に作り直さず、Linux のイメージのままブラウザのタブの中で動きます。サーバーはありません。
 

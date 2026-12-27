@@ -2,7 +2,7 @@
 
 [English](README.md) | [日本語](README.ja.md) | 中文
 
-**在线体验：https://sandbox-django.nautra.dev/**（请在电脑上用新版 Chrome 或 Edge 打开）
+**在线体验：https://sandbox-django.nautra.dev/**（请在电脑上用新版 Chrome、Edge 或 Firefox 打开）
 
 在 `python:3.13-alpine` 上运行 Django 5.2、gunicorn 和 SQLite 的图书管理后台。无需为 WebAssembly 重新构建，直接以 Linux 镜像的形式在浏览器标签页中运行，也没有服务器。
 
