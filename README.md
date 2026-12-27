@@ -2,7 +2,7 @@
 
 English | [日本語](README.ja.md) | [中文](README.zh.md)
 
-**Try it: https://django.nautra.dev/** (a recent Chrome or Edge on a computer)
+**Try it: https://sandbox-django.nautra.dev/** (a recent Chrome or Edge on a computer)
 
 The admin of a small library: Django 5.2, gunicorn and SQLite on `python:3.13-alpine`. It runs inside a browser tab from its Linux image, without a build for WebAssembly and without a server.
 
